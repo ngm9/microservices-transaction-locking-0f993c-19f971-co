@@ -1,0 +1,26 @@
+target/
+*.class
+*.jar
+*.war
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+build/
+out/
+*.log
+*.tmp
+*.swp
+.DS_Store
+.gradle/
+.settings/
+*.prefs
+.project
+.classpath
+
+# Test reports
+surefire-reports/
+
+# Maven
+.mvn/
